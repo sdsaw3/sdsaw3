@@ -1,9 +1,11 @@
 # Vesper by SypherScore (Open Tools, MCP & Perp DEX Benchmarks)
 
-Non-custodial hosted trading bots, cross-venue delta-neutral execution, and open-source Cost per $1M Volume (CPM) auditing tools for 24/7 perpetual DEXs.
+Non-custodial hosted trading terminal, cross-venue delta-neutral execution, and open-source Cost per $1M Volume (CPM) auditing tools for 24/7 perpetual DEXs. Independent project, not affiliated with Vesper Finance.
 
 - **Website:** https://sypherscore.com/vesper ([中文](https://sypherscore.com/zh/vesper) | [한국어](https://sypherscore.com/ko/vesper) | [日本語](https://sypherscore.com/ja/vesper))
-- **DeFiLlama Interface Ranking:** [#19 globally among 122 perp interfaces ($1.26B+ verified cumulative volume)](https://defillama.com/protocol/vesper-by-sypherscore)
+- **DeFiLlama Interface Ranking:** [#16 globally among perp interfaces ($1.26B+ verified cumulative volume)](https://defillama.com/protocol/vesper-by-sypherscore)
+- **Security & Trust Center:** [Security Whitepaper v2.0](https://sypherscore.com/whitepaper) ([Standalone PDF](https://sypherscore.com/static/SypherScore_Security_Whitepaper_v2.0.pdf)) | [Documentation v2.0](https://sypherscore.com/docs) | [security.txt](https://sypherscore.com/.well-known/security.txt)
+- **Official Contacts:** `security@sypherscore.com` (security & wallet reviews) | `team@sypherscore.com` | [X @Vesper_mm](https://x.com/Vesper_mm) | [Telegram](https://t.me/sypherscore)
 - **Public Read-Only MCP Server:** `https://sypherscore.com/mcp` (Official MCP Registry ID: `com.sypherscore/vesper`, 9 tools, zero auth, zero keys)
 - **Pricing & Custody:** $0/month subscription, 0% profit share, trade-only API or session keys (zero withdrawal permissions), 100% of exchange points stay on your wallet.
 
