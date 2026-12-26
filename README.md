@@ -1,6 +1,6 @@
 # Vesper by SypherScore (Open Tools, MCP & Perp DEX Benchmarks)
 
-Non-custodial hosted trading terminal, cross-venue delta-neutral execution, and open-source Cost per $1M Volume (CPM) auditing tools for 24/7 perpetual DEXs. Independent project, not affiliated with Vesper Finance.
+Non-custodial hosted trading terminal, cross-venue delta-neutral execution, and open-source Cost per $1M Volume (CPM) auditing tools for 24/7 perpetual DEXs.
 
 - **Website:** https://sypherscore.com/vesper ([中文](https://sypherscore.com/zh/vesper) | [한국어](https://sypherscore.com/ko/vesper) | [日本語](https://sypherscore.com/ja/vesper))
 - **DeFiLlama Interface Ranking:** [#16 globally among perp interfaces ($1.26B+ verified cumulative volume)](https://defillama.com/protocol/vesper-by-sypherscore)
